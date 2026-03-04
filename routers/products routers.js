@@ -1,4 +1,4 @@
-const express = require("express");
+export default mongoose.model("Product", productSchema);
 const router = express.Router();
 const multer = require("multer");
 const {
