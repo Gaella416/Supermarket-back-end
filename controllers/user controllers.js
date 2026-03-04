@@ -1,4 +1,4 @@
-import User from '../models/User.js';
+import User from '../../../middleware/models/User.js';
 
 // GET all users
 export const getAllUsers = async (req, res) => {

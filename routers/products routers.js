@@ -7,7 +7,7 @@ const {
   createProduct,
   updateProduct,
   deleteProduct,
-} = require("../controllers/productController");
+} = require("../config/controllers/productController.js");
 
 // MULTER CONFIG
 const storage = multer.diskStorage({
