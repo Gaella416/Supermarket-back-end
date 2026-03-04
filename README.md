@@ -88,4 +88,6 @@ Make sure the backend server is running.
 
 ## Figma Design
 
-Figma Link:[](https://www.figma.com/design/vp9Ip4RoDbG2NnUcFgDlBq/Untitled?node-id=0-1&p=f&t=mhp5Pa6shtAJeK2s-0)
+Figma Link:
+https://www.figma.com/design/vp9Ip4RoDbG2NnUcFgDlBq/Untitled?node-id=0-1&p=f&t=mhp5Pa6shtAJeK2s-0
+
